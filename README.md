@@ -1,124 +1,65 @@
-# Ouneeb Ur Rehman - Portfolio Website
+# Ouneeb Ur Rehman - Portfolio (Next.js)
 
-Professional portfolio website showcasing my experience as a Senior Mobile Developer & Frontend Developer.
+Personal portfolio rebuilt in **Next.js 16 (App Router, TypeScript, static export)** with the look and animations of the Trion dark template. All content is data-driven: edit the files in `src/data/` and the pages update.
 
-## 🚀 Quick Deployment to Firebase
+## Run locally
 
-### Method 1: Using the Automated Script (Easiest)
-
-**On Mac/Linux:**
-```bash
-./prepare-for-deployment.sh
-firebase login
-firebase deploy
+```powershell
+npm install
+npm run dev        # http://localhost:3000
+npm run build      # static export into ./out
 ```
 
-**On Windows:**
-```cmd
-prepare-for-deployment.bat
-firebase login
-firebase deploy
-```
+## Where things live
 
-### Method 2: Manual Deployment
+| Path | What |
+|---|---|
+| `src/data/profile.ts` | Name, contact details, socials, hero slides, service tabs, counters |
+| `src/data/projects.ts` | Every project card: text, images, store links, tags, filter categories |
+| `src/data/resume.ts` | Experience, education, skills (pie charts), tools |
+| `src/app/*` | Routes: `/`, `/projects`, `/portfolio`, `/about`, `/contact` |
+| `src/components/*` | Slider, page transition, cursor, counters, pie charts, grid, map, form |
+| `public/css/` | Template CSS (plugins, style, dark-style, color) + `custom.css` for your overrides |
+| `public/images/projects/` | Project screenshots (800 x 530). SVG files are placeholders to replace |
 
-1. **Install Firebase CLI:**
-   ```bash
-   npm install -g firebase-tools
-   ```
+**Add a project**: append an object to `projects` in `src/data/projects.ts` and drop its images into `public/images/projects/`. It appears on the Projects page, the Portfolio grid and the sidebar automatically.
 
-2. **Login to Firebase:**
-   ```bash
-   firebase login
-   ```
+**Change the accent colour**: find and replace `#F7B90F` in `public/css/color.css` and `public/css/custom.css`.
 
-3. **Prepare files:**
-   Run the preparation script:
-   - Mac/Linux: `./prepare-for-deployment.sh`
-   - Windows: `prepare-for-deployment.bat`
+## How the template effects were ported
 
-4. **Deploy:**
-   ```bash
-   firebase deploy
-   ```
+| Template (jQuery) | Here |
+|---|---|
+| AJAX page loader + tile curtain | `UiProvider` + `TransitionLink` + `PageTransition` (CSS transitions, then `router.push`) |
+| Swiper 4 sliders | `swiper/react` v14 (`HeroSlider`, `ProjectCard`) |
+| Scrollax parallax headers | `ParallaxSection` with Framer Motion `useScroll` |
+| countTo counters | `Counters` (requestAnimationFrame + IntersectionObserver) |
+| easyPieChart | `PieCharts` (animated SVG rings) |
+| Isotope filter grid | `PortfolioGrid` with Framer Motion `layout` animations |
+| lightGallery | `Lightbox` (minimal modal) |
+| Leaflet map | `react-leaflet`, loaded client-side only |
+| Custom cursor (TweenMax) | `Cursor` (rAF lerp) |
+| Contact form PHP | `ContactForm` posting to FormSubmit |
 
-5. **Your site is live!** 🎉
+## Deploy for free
 
-## 📖 Detailed Instructions
+### Option A: Vercel (recommended, zero config)
+1. Push this folder to a GitHub repo.
+2. Go to vercel.com, "Add New Project", import the repo, click Deploy.
+3. Every push to `main` redeploys. Custom domain is free too.
 
-See [FIREBASE_DEPLOYMENT_GUIDE.md](FIREBASE_DEPLOYMENT_GUIDE.md) for complete step-by-step instructions.
+### Option B: GitHub Pages
+1. Push to GitHub. In the repo: Settings -> Pages -> Source: **GitHub Actions**.
+2. The included workflow `.github/workflows/deploy-pages.yml` builds and publishes on every push to `main`.
+3. If the repo is named `<your-user>.github.io` the site is at the root. Otherwise it is served under `/<repo>/`; the workflow sets `NEXT_PUBLIC_BASE_PATH` automatically.
 
-## 📁 Project Structure
+### Option C: Netlify / Cloudflare Pages
+Build command `npm run build`, publish directory `out`.
 
-```
-qayyum_portfolio/
-├── index.html              # Home page
-├── about.html              # About page with experience
-├── contact.html            # Contact page
-├── portfolio.html          # Portfolio gallery
-├── project.html            # Projects listing
-├── assets/                 # CSS, JS, images
-├── about_files/            # About page resources
-├── contact_files/          # Contact page resources
-├── portfolio_files/        # Portfolio resources
-├── project_files/          # Project resources
-└── index/                  # Deployment folder (auto-generated)
-```
+## Contact form
 
-## ✨ What's Updated
+Messages go through FormSubmit to the address in `src/data/profile.ts`. The first submission triggers a one-time activation email. Click the link in it, otherwise messages are not delivered.
 
-- ✅ Updated all content with your CV information
-- ✅ Updated copyright to "Ouneeb Ur Rehman 2024"
-- ✅ Correct contact information (email, LinkedIn, GitHub, Stack Overflow)
-- ✅ Experience section updated with all positions
-- ✅ Skills section matches your CV
-- ✅ Ready for Firebase deployment
+## Still to fill in
 
-## 🔧 Technologies Used
-
-- HTML5
-- CSS3
-- JavaScript
-- Firebase Hosting
-
-## 📞 Contact Information
-
-- **Email:** engrouneeb1994@email.com
-- **Location:** Islamabad, Pakistan
-- **LinkedIn:** [linkedin.com/in/ouneeb-ur-rehman](https://linkedin.com/in/ouneeb-ur-rehman)
-- **GitHub:** [github.com/engrouneeb](https://github.com/engrouneeb)
-- **Stack Overflow:** [stackoverflow.com/users/ouneeb-ur-rehman](https://stackoverflow.com/users/ouneeb-ur-rehman)
-
-## 🌟 Features
-
-- Responsive design
-- Dark theme
-- Smooth animations
-- Project showcase
-- Skills visualization
-- Contact form
-- Social media integration
-
-## 📝 Making Updates
-
-1. Edit the HTML files in the root directory
-2. Run the preparation script
-3. Deploy with `firebase deploy`
-
-## 🧪 Testing Locally
-
-Before deploying, test your site locally:
-
-```bash
-firebase serve
-```
-
-Then visit `http://localhost:5000` in your browser.
-
-## 🆘 Need Help?
-
-Refer to the [FIREBASE_DEPLOYMENT_GUIDE.md](FIREBASE_DEPLOYMENT_GUIDE.md) for troubleshooting and detailed instructions.
-
----
-
-**© 2024 Ouneeb Ur Rehman. All rights reserved.**
+See `CONTENT-TODO.md`.

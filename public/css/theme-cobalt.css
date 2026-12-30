@@ -1,0 +1,744 @@
+/* Generated: the cobalt / graphite / stone variant. Active when <html> has class "theme-cobalt".
+   Palette: graphite #1F2124 #26292D #2A2D31 #363A3F, stone #EDE9E3 #D8D2C8 #A8A29A, cobalt #2563EB (fills) #6F9BFF (text) #3B7BF0 (lines). */
+
+/* from dark-style.css */
+html.theme-cobalt body,
+html.theme-cobalt .main-loader-wrap,
+html.theme-cobalt .fixed-filter .filter-header,
+html.theme-cobalt .wrap-inner .gallery-items.hid-port-info .grid-det,
+html.theme-cobalt .team-social li a:hover,
+html.theme-cobalt .tab-content:not(.tabNoCss) h3 {
+	background: #1F2124;
+}
+html.theme-cobalt header.main-header,
+html.theme-cobalt .nav-holder-wrap,
+html.theme-cobalt .footer-inner,
+html.theme-cobalt .loader-spin:after,
+html.theme-cobalt .pl-row span,
+html.theme-cobalt .inline-filter a,
+html.theme-cobalt .grid-det,
+html.theme-cobalt .gallery-items.hid-port-info .grid-det,
+html.theme-cobalt .fixed-filter,
+html.theme-cobalt .filter-wrap.inline-filter.boxed-filter,
+html.theme-cobalt .wrap-inner,
+html.theme-cobalt .portfolio-wrap .swiper-scrollbar,
+html.theme-cobalt .scroll-nav-wrap,
+html.theme-cobalt .inline-facts,
+html.theme-cobalt .team-social li a,
+html.theme-cobalt .custom-inner-content ul,
+html.theme-cobalt .tab-content:not(.tabNoCss),
+html.theme-cobalt .tb-item,
+html.theme-cobalt .chart,
+html.theme-cobalt .client-text,
+html.theme-cobalt .client-item,
+html.theme-cobalt .contact-detail,
+html.theme-cobalt .pagination,
+html.theme-cobalt .ws_column,
+html.theme-cobalt .cat-wid li a {
+	background: #2A2D31;
+}
+html.theme-cobalt .middle-circle,
+html.theme-cobalt .appn i,
+html.theme-cobalt .tooltip,
+html.theme-cobalt .team-link:before,
+html.theme-cobalt .client-item:hover .client-img,
+html.theme-cobalt #contact-form input[type=text]:focus,
+html.theme-cobalt #contact-form textarea:focus,
+html.theme-cobalt input[type=email]:focus {
+	background: #26292D;
+}
+html.theme-cobalt .breadcrumb-wrap:before,
+html.theme-cobalt .nav-holder-wrap:before,
+html.theme-cobalt #subscribe .enteremail,
+html.theme-cobalt .inline-facts:before {
+	background: rgba(255, 255, 255, 0.05);
+}
+html.theme-cobalt .appn span,
+html.theme-cobalt .sec-dec,
+html.theme-cobalt blockquote,
+html.theme-cobalt .team-box,
+html.theme-cobalt .resum-header,
+html.theme-cobalt .custom-inner-content,
+html.theme-cobalt .serv-text,
+html.theme-cobalt .testi-header h3,
+html.theme-cobalt .testi-num,
+html.theme-cobalt .testi-text,
+html.theme-cobalt .skillbar-bg,
+html.theme-cobalt #contact-form input[type="text"],
+html.theme-cobalt #contact-form textarea,
+html.theme-cobalt .post,
+html.theme-cobalt .comment-text,
+html.theme-cobalt .control-group .controls input,
+html.theme-cobalt .control-group .controls textarea {
+	background: #363A3F;
+}
+html.theme-cobalt .loader-dec:before,
+html.theme-cobalt .loader-dec:after,
+html.theme-cobalt .dec-list:before,
+html.theme-cobalt .page-nav:before,
+html.theme-cobalt .piechart:before,
+html.theme-cobalt .swiper-pagination.client-pagin:before,
+html.theme-cobalt .testilider:before,
+html.theme-cobalt .team-single-social:before,
+html.theme-cobalt .widget-posts-descr:before,
+html.theme-cobalt .widget-posts-descr:after,
+html.theme-cobalt .single-post:after,
+html.theme-cobalt .post-author-wrap ul:before {
+	background: rgba(255, 255, 255, 0.09);
+}
+html.theme-cobalt .nav-holder li,
+html.theme-cobalt .to-top span,
+html.theme-cobalt .fixed-filter .filter-header,
+html.theme-cobalt .sl-tabs li i {
+	background: rgba(255, 255, 255, 0.02);
+}
+html.theme-cobalt header.main-header:before,
+html.theme-cobalt .nav-social:before,
+html.theme-cobalt .footer-decor,
+html.theme-cobalt .grid-det:before,
+html.theme-cobalt .sec-dec:before,
+html.theme-cobalt .serv-dec,
+html.theme-cobalt .line-dec {
+	background: rgba(255, 255, 255, 0.1);
+}
+html.theme-cobalt .fixed-filter .gallery-filters a:before,
+html.theme-cobalt .fixed-filter .gallery-filters a:after,
+html.theme-cobalt .inline-filter .gallery-filters a:after,
+html.theme-cobalt .inline-filter .gallery-filters a:before,
+html.theme-cobalt .scroll-nav ul li a:before,
+html.theme-cobalt .scroll-nav ul li a:after,
+html.theme-cobalt .sl-tabs li:after,
+html.theme-cobalt .search {
+	background: rgba(255, 255, 255, 0.2);
+}
+html.theme-cobalt .share-wrapper,
+html.theme-cobalt .share-button:before,
+html.theme-cobalt .post-tags li a {
+	background: #1C1E21;
+}
+html.theme-cobalt .footer-wrap:before,
+html.theme-cobalt .circle-bg,
+html.theme-cobalt .dec-list li,
+html.theme-cobalt .piechart-holder h4,
+html.theme-cobalt .card-item_num {
+	background: #24272A;
+}
+html.theme-cobalt .element-item:before,
+html.theme-cobalt .nav-button span {
+	background: #EDE9E3;
+}
+html.theme-cobalt .breadcrumb-wrap span,
+html.theme-cobalt .nav-holder li a,
+html.theme-cobalt .nav-contacts li a,
+html.theme-cobalt .footer-inner h3,
+html.theme-cobalt .policy-box,
+html.theme-cobalt .to-top span,
+html.theme-cobalt .to-top:hover i,
+html.theme-cobalt #subscribe .enteremail,
+html.theme-cobalt #subscribe .enteremail::-webkit-input-placeholder,
+html.theme-cobalt .inline-filter a,
+html.theme-cobalt .grid-det h3 a,
+html.theme-cobalt .gallery-items.hid-port-info .grid-det h3 a,
+html.theme-cobalt .fixed-filter .gallery-filters a,
+html.theme-cobalt .section-title h2,
+html.theme-cobalt .text-title,
+html.theme-cobalt .project-detail-wrap p,
+html.theme-cobalt .dec-list li,
+html.theme-cobalt .appn i,
+html.theme-cobalt .tooltip,
+html.theme-cobalt .appn span,
+html.theme-cobalt .scroll-nav ul li a,
+html.theme-cobalt .about-text h3,
+html.theme-cobalt .about-text p,
+html.theme-cobalt .team-info p,
+html.theme-cobalt .team-link,
+html.theme-cobalt .resum-header h3,
+html.theme-cobalt .custom-inner-content h4,
+html.theme-cobalt .custom-inner-content p,
+html.theme-cobalt .tab-content:not(.tabNoCss) p,
+html.theme-cobalt .tab-content:not(.tabNoCss) h3,
+html.theme-cobalt .sl-tabs li h3,
+html.theme-cobalt .piechart-holder h4,
+html.theme-cobalt .client-text h4,
+html.theme-cobalt .clients-header h2,
+html.theme-cobalt .contact-detail h3,
+html.theme-cobalt #contact-form input[type="text"],
+html.theme-cobalt #contact-form textarea,
+html.theme-cobalt .error_message,
+html.theme-cobalt #success_page h3,
+html.theme-cobalt .pagination a,
+html.theme-cobalt .widget-sidebar.ws_column h3,
+html.theme-cobalt .widget-posts-descr a,
+html.theme-cobalt .cat-wid li a,
+html.theme-cobalt .post h4 a,
+html.theme-cobalt .post p,
+html.theme-cobalt .post-author-wrap h3 a,
+html.theme-cobalt .post-author-wrap p,
+html.theme-cobalt #comments-title,
+html.theme-cobalt #reply-title,
+html.theme-cobalt .fn a,
+html.theme-cobalt .comment-text p,
+html.theme-cobalt .control-group .controls input,
+html.theme-cobalt .control-group .controls textarea,
+html.theme-cobalt .subscribe-message {
+	color: #EDE9E3;
+}
+html.theme-cobalt .nav-title,
+html.theme-cobalt .footer-inner p,
+html.theme-cobalt .fixed-filter .filter-header,
+html.theme-cobalt .section-title h4,
+html.theme-cobalt .project-detail-wrap blockquote p,
+html.theme-cobalt .inline-facts h6,
+html.theme-cobalt .team-info h4,
+html.theme-cobalt .resum-header span,
+html.theme-cobalt .custom-inner-content ul li,
+html.theme-cobalt .percent,
+html.theme-cobalt .testi-text p,
+html.theme-cobalt .skill-bar-percent,
+html.theme-cobalt .custom-skillbar-title span,
+html.theme-cobalt .contact-detail p,
+html.theme-cobalt #success_page p,
+html.theme-cobalt .widget-posts-date,
+html.theme-cobalt .post-opt li span,
+html.theme-cobalt .post-opt li a,
+html.theme-cobalt .post-author-wrap span,
+html.theme-cobalt .comment-meta,
+html.theme-cobalt .comment-meta a {
+	color: #A8A29A;
+}
+html.theme-cobalt .to-top i,
+html.theme-cobalt .appn:hover span,
+html.theme-cobalt .sl-tabs li.current h3,
+html.theme-cobalt .testi-text:before,
+html.theme-cobalt .post-author-wrap li a {
+	color: #000;
+}
+html.theme-cobalt .nav-holder li,
+html.theme-cobalt .nav-holder li:first-child,
+html.theme-cobalt .to-top span,
+html.theme-cobalt .footer-inner,
+html.theme-cobalt .footer-wrap:before,
+html.theme-cobalt .pl-row span,
+html.theme-cobalt .grid-det,
+html.theme-cobalt .sec-dec,
+html.theme-cobalt .dec-list li,
+html.theme-cobalt .scroll-nav ul li,
+html.theme-cobalt .scroll-nav ul,
+html.theme-cobalt .scroll-nav ul li:last-child,
+html.theme-cobalt .inline-facts:before,
+html.theme-cobalt .tab-content:not(.tabNoCss),
+html.theme-cobalt .tab-content:not(.tabNoCss) h3,
+html.theme-cobalt .piechart-holder h4,
+html.theme-cobalt .pagination,
+html.theme-cobalt .pagination a {
+	border-color: rgba(255, 255, 255, 0.05);
+}
+html.theme-cobalt .policy-box,
+html.theme-cobalt .circle-bg,
+html.theme-cobalt .middle-circle,
+html.theme-cobalt .loader-spin:after,
+html.theme-cobalt .inline-filter a,
+html.theme-cobalt .fixed-filter .filter-header,
+html.theme-cobalt .fixed-filter .gallery-filters a,
+html.theme-cobalt .section-title h4,
+html.theme-cobalt .appn span,
+html.theme-cobalt .tooltip,
+html.theme-cobalt .team-social-wrap,
+html.theme-cobalt .team-social li a,
+html.theme-cobalt .team-box,
+html.theme-cobalt .resum-header,
+html.theme-cobalt .custom-inner-content,
+html.theme-cobalt .custom-inner-holder,
+html.theme-cobalt .custom-inner-content ul,
+html.theme-cobalt .serv-text,
+html.theme-cobalt .tb-item,
+html.theme-cobalt .sl-tabs li i,
+html.theme-cobalt .client-text,
+html.theme-cobalt .clients-header h2,
+html.theme-cobalt .testi-header h3,
+html.theme-cobalt .testi-num,
+html.theme-cobalt .testi-text,
+html.theme-cobalt .contact-detail,
+html.theme-cobalt .card-item_num,
+html.theme-cobalt .widget-sidebar.ws_column h3,
+html.theme-cobalt .cat-item:before,
+html.theme-cobalt #comments-title,
+html.theme-cobalt #reply-title,
+html.theme-cobalt .comment-text {
+	border-color: rgba(255, 255, 255, 0.09);
+}
+html.theme-cobalt .loader-spin span {
+	border-color: #6B6E73;
+}
+html.theme-cobalt #subscribe .enteremail {
+	border-left-color: #6B6E73;
+}
+html.theme-cobalt .shadow-box,
+html.theme-cobalt header.main-header,
+html.theme-cobalt .share-button,
+html.theme-cobalt .to-top i,
+html.theme-cobalt .filter-wrap.inline-filter.boxed-filter.fix-box,
+html.theme-cobalt .page-nav a.ppn,
+html.theme-cobalt .page-nav a.npn,
+html.theme-cobalt .tooltip,
+html.theme-cobalt .portfolio-wrap .carousel-counter,
+html.theme-cobalt .scroll-nav-wrap,
+html.theme-cobalt .inline-facts,
+html.theme-cobalt .piechart-holder h4,
+html.theme-cobalt .client-item,
+html.theme-cobalt .client-item:hover,
+html.theme-cobalt .testilider .swiper-pagination,
+html.theme-cobalt .testi-link,
+html.theme-cobalt .contact-detail,
+html.theme-cobalt #contact-form input[type=text]:focus,
+html.theme-cobalt #contact-form textarea:focus,
+html.theme-cobalt input[type=email]:focus {
+	box-shadow: 0px 5px 10px 2px rgb(0 0 0 / 5%);
+}
+html.theme-cobalt .loader-spin span {
+	border-top-color: transparent;
+	border-bottom-color: transparent;
+}
+html.theme-cobalt .team-single-social li a,
+html.theme-cobalt #contact-form input[type="text"],
+html.theme-cobalt #contact-form textarea,
+html.theme-cobalt .input-wrap,
+html.theme-cobalt .post,
+html.theme-cobalt .post-tags li a,
+html.theme-cobalt .post-author-wrap li a,
+html.theme-cobalt .control-group .controls input,
+html.theme-cobalt .control-group .controls textarea {
+	border-color: transparent;
+}
+html.theme-cobalt .input-wrap {
+	background: none;
+}
+html.theme-cobalt .inline-facts i {
+	box-shadow: 0px 0px 0px 7px rgba(255, 255, 255, 0.14);
+}
+@media only screen and (max-width: 1258px) {
+html.theme-cobalt .inline-filter {
+	background: #2A2D31;
+}
+}
+@media only screen and (max-width: 1068px) {
+html.theme-cobalt .mob-filter_btn {
+	background: #2A2D31;
+	border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+	border-top: 1px solid rgba(255, 255, 255, 0.09);
+	color: #EDE9E3;
+}
+html.theme-cobalt .filter-wrap.inline-filter .gallery-filters a {
+	border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+}
+html.theme-cobalt .fixed-filter .filter-header {
+	color: #EDE9E3;
+}
+}
+
+/* from color.css */
+html.theme-cobalt .share-button,
+html.theme-cobalt .breadcrumb-wrap:after,
+html.theme-cobalt .nav-holder  li:before,
+html.theme-cobalt .slider-zoom,
+html.theme-cobalt .portfolio-wrap .swiper-scrollbar-drag,
+html.theme-cobalt .nav-social li a,
+html.theme-cobalt .interact a,
+html.theme-cobalt .thumb-button,
+html.theme-cobalt .promo-video a,
+html.theme-cobalt header.main-header:after,
+html.theme-cobalt #subscribe-button,
+html.theme-cobalt .footer-decor:before,
+html.theme-cobalt .middle-circle:before,
+html.theme-cobalt .small-circle,
+html.theme-cobalt .to-top i:hover,
+html.theme-cobalt .cssload-ball_1,
+html.theme-cobalt .scroll-nav ul li  a:after,
+html.theme-cobalt .about-image:before,
+html.theme-cobalt .inline-facts i,
+html.theme-cobalt .btn,
+html.theme-cobalt .team-link,
+html.theme-cobalt .client-link,
+html.theme-cobalt .client-control .swiper-button-next,
+html.theme-cobalt .client-control .swiper-button-prev,
+html.theme-cobalt .clients-header h2:before,
+html.theme-cobalt .client-control .swiper-button-next i:hover,
+html.theme-cobalt .client-control .swiper-button-prev i:hover,
+html.theme-cobalt .swiper-pagination.client-pagin .swiper-pagination-bullet-active,
+html.theme-cobalt .testi-link,
+html.theme-cobalt .testilider .swiper-pagination,
+html.theme-cobalt .testilider .swiper-button,
+html.theme-cobalt .serv-overlay,
+html.theme-cobalt .sl-tabs li.current .tb-item,
+html.theme-cobalt .serv-dec:before,
+html.theme-cobalt .dec-list li:before,
+html.theme-cobalt .price,
+html.theme-cobalt .color-bg,
+html.theme-cobalt .parallax-section .section-title  h2:before,
+html.theme-cobalt .input-wrap i,
+html.theme-cobalt .contact-detail i,
+html.theme-cobalt .fixed-filter .gallery-filters  a:after,
+html.theme-cobalt .box-item.vis-det a.image-popup:after,
+html.theme-cobalt .box-item.vis-det a.popgal:after,
+html.theme-cobalt .fixed-filter .folio-counter,
+html.theme-cobalt .grid-det:after,
+html.theme-cobalt .inline-filter .gallery-filters a:after,
+html.theme-cobalt .inline-filter .folio-counter,
+html.theme-cobalt .portfolio-wrap .carousel-counter,
+html.theme-cobalt .page-nav a.ppn,
+html.theme-cobalt .page-nav a.npn,
+html.theme-cobalt .appn:after,
+html.theme-cobalt .sw-button,
+html.theme-cobalt .section-title  h4:before,
+html.theme-cobalt .image-slider  .swiper-button-prev i,
+html.theme-cobalt .image-slider  .swiper-button-next i,
+html.theme-cobalt .home-slider  .swiper-button-prev i,
+html.theme-cobalt .home-slider  .swiper-button-next i,
+html.theme-cobalt .custom-skillbar,
+html.theme-cobalt .team-single-social:after,
+html.theme-cobalt .post-tags:after,
+html.theme-cobalt .current-page,
+html.theme-cobalt .controls button,
+html.theme-cobalt .post-author-wrap ul:after,
+html.theme-cobalt .slide-progress,
+html.theme-cobalt .hero-dec:before,
+html.theme-cobalt .swiper-container-horizontal>.swiper-pagination-bullets .swiper-pagination-bullet.swiper-pagination-bullet-active,
+html.theme-cobalt .share-icon,
+html.theme-cobalt .appn:hover span,
+html.theme-cobalt .pagination a:hover,
+html.theme-cobalt .pagination a.current-page,
+html.theme-cobalt .progress-bar,
+html.theme-cobalt .image-slider  .swiper-button-prev,
+html.theme-cobalt .image-slider  .swiper-button-next,
+html.theme-cobalt .home-slider  .swiper-button-prev,
+html.theme-cobalt .home-slider  .swiper-button-next,
+html.theme-cobalt .hero-item h3:before,
+html.theme-cobalt .grid-carousel-title  h3:before,
+html.theme-cobalt .fs-slider-wrap_pagination .swiper-pagination-bullet.swiper-pagination-bullet-active,
+html.theme-cobalt .carousle-item-dec:before,
+html.theme-cobalt .line-dec:before,
+html.theme-cobalt .team-image a:before,
+html.theme-cobalt .resum-header i,
+html.theme-cobalt .custom-inner-content ul li:before,
+html.theme-cobalt .custom-inner-content:before,
+html.theme-cobalt .swiper-pagination.client-pagin:after,
+html.theme-cobalt .sec-dec:after,
+html.theme-cobalt .hp_popup,
+html.theme-cobalt .error-wrap:before,
+html.theme-cobalt .loader-spin:before,
+html.theme-cobalt .loader-bg2,
+html.theme-cobalt .pvlin,
+html.theme-cobalt .nav-holder li span.nav-dec,
+html.theme-cobalt .nav-holder li span.nav-dec:before,
+html.theme-cobalt .to-top i,
+html.theme-cobalt .big-circle:before,
+html.theme-cobalt .team-single-social li a,
+html.theme-cobalt .widget-posts-descr:after,
+html.theme-cobalt .post-author-wrap li a {
+	background: #2563EB;
+}
+html.theme-cobalt .share-button,
+html.theme-cobalt .slider-zoom,
+html.theme-cobalt .portfolio-wrap .swiper-scrollbar-drag,
+html.theme-cobalt .nav-social li a,
+html.theme-cobalt .interact a,
+html.theme-cobalt .thumb-button,
+html.theme-cobalt .promo-video a,
+html.theme-cobalt #subscribe-button,
+html.theme-cobalt .small-circle,
+html.theme-cobalt .to-top i:hover,
+html.theme-cobalt .cssload-ball_1,
+html.theme-cobalt .inline-facts i,
+html.theme-cobalt .btn,
+html.theme-cobalt .team-link,
+html.theme-cobalt .client-link,
+html.theme-cobalt .client-control .swiper-button-next,
+html.theme-cobalt .client-control .swiper-button-prev,
+html.theme-cobalt .client-control .swiper-button-next i:hover,
+html.theme-cobalt .client-control .swiper-button-prev i:hover,
+html.theme-cobalt .swiper-pagination.client-pagin .swiper-pagination-bullet-active,
+html.theme-cobalt .testi-link,
+html.theme-cobalt .testilider .swiper-pagination,
+html.theme-cobalt .testilider .swiper-button,
+html.theme-cobalt .serv-overlay,
+html.theme-cobalt .sl-tabs li.current .tb-item,
+html.theme-cobalt .price,
+html.theme-cobalt .color-bg,
+html.theme-cobalt .input-wrap i,
+html.theme-cobalt .contact-detail i,
+html.theme-cobalt .fixed-filter .folio-counter,
+html.theme-cobalt .inline-filter .folio-counter,
+html.theme-cobalt .portfolio-wrap .carousel-counter,
+html.theme-cobalt .page-nav a.ppn,
+html.theme-cobalt .page-nav a.npn,
+html.theme-cobalt .sw-button,
+html.theme-cobalt .image-slider  .swiper-button-prev i,
+html.theme-cobalt .image-slider  .swiper-button-next i,
+html.theme-cobalt .home-slider  .swiper-button-prev i,
+html.theme-cobalt .home-slider  .swiper-button-next i,
+html.theme-cobalt .custom-skillbar,
+html.theme-cobalt .current-page,
+html.theme-cobalt .controls button,
+html.theme-cobalt .slide-progress,
+html.theme-cobalt .swiper-container-horizontal>.swiper-pagination-bullets .swiper-pagination-bullet.swiper-pagination-bullet-active,
+html.theme-cobalt .share-icon,
+html.theme-cobalt .appn:hover span,
+html.theme-cobalt .pagination a:hover,
+html.theme-cobalt .pagination a.current-page,
+html.theme-cobalt .progress-bar,
+html.theme-cobalt .image-slider  .swiper-button-prev,
+html.theme-cobalt .image-slider  .swiper-button-next,
+html.theme-cobalt .home-slider  .swiper-button-prev,
+html.theme-cobalt .home-slider  .swiper-button-next,
+html.theme-cobalt .fs-slider-wrap_pagination .swiper-pagination-bullet.swiper-pagination-bullet-active,
+html.theme-cobalt .resum-header i,
+html.theme-cobalt .hp_popup,
+html.theme-cobalt .loader-bg2,
+html.theme-cobalt .pvlin,
+html.theme-cobalt .nav-holder li span.nav-dec,
+html.theme-cobalt .to-top i,
+html.theme-cobalt .team-single-social li a,
+html.theme-cobalt .post-author-wrap li a,
+html.theme-cobalt .share-button i,
+html.theme-cobalt .share-button span,
+html.theme-cobalt .slider-zoom i,
+html.theme-cobalt .slider-zoom span,
+html.theme-cobalt .portfolio-wrap .swiper-scrollbar-drag i,
+html.theme-cobalt .portfolio-wrap .swiper-scrollbar-drag span,
+html.theme-cobalt .nav-social li a i,
+html.theme-cobalt .nav-social li a span,
+html.theme-cobalt .interact a i,
+html.theme-cobalt .interact a span,
+html.theme-cobalt .thumb-button i,
+html.theme-cobalt .thumb-button span,
+html.theme-cobalt .promo-video a i,
+html.theme-cobalt .promo-video a span,
+html.theme-cobalt #subscribe-button i,
+html.theme-cobalt #subscribe-button span,
+html.theme-cobalt .small-circle i,
+html.theme-cobalt .small-circle span,
+html.theme-cobalt .to-top i:hover i,
+html.theme-cobalt .to-top i:hover span,
+html.theme-cobalt .cssload-ball_1 i,
+html.theme-cobalt .cssload-ball_1 span,
+html.theme-cobalt .inline-facts i i,
+html.theme-cobalt .inline-facts i span,
+html.theme-cobalt .btn i,
+html.theme-cobalt .btn span,
+html.theme-cobalt .team-link i,
+html.theme-cobalt .team-link span,
+html.theme-cobalt .client-link i,
+html.theme-cobalt .client-link span,
+html.theme-cobalt .client-control .swiper-button-next i,
+html.theme-cobalt .client-control .swiper-button-next span,
+html.theme-cobalt .client-control .swiper-button-prev i,
+html.theme-cobalt .client-control .swiper-button-prev span,
+html.theme-cobalt .client-control .swiper-button-next i:hover i,
+html.theme-cobalt .client-control .swiper-button-next i:hover span,
+html.theme-cobalt .client-control .swiper-button-prev i:hover i,
+html.theme-cobalt .client-control .swiper-button-prev i:hover span,
+html.theme-cobalt .swiper-pagination.client-pagin .swiper-pagination-bullet-active i,
+html.theme-cobalt .swiper-pagination.client-pagin .swiper-pagination-bullet-active span,
+html.theme-cobalt .testi-link i,
+html.theme-cobalt .testi-link span,
+html.theme-cobalt .testilider .swiper-pagination i,
+html.theme-cobalt .testilider .swiper-pagination span,
+html.theme-cobalt .testilider .swiper-button i,
+html.theme-cobalt .testilider .swiper-button span,
+html.theme-cobalt .serv-overlay i,
+html.theme-cobalt .serv-overlay span,
+html.theme-cobalt .sl-tabs li.current .tb-item i,
+html.theme-cobalt .sl-tabs li.current .tb-item span,
+html.theme-cobalt .price i,
+html.theme-cobalt .price span,
+html.theme-cobalt .color-bg i,
+html.theme-cobalt .color-bg span,
+html.theme-cobalt .input-wrap i i,
+html.theme-cobalt .input-wrap i span,
+html.theme-cobalt .contact-detail i i,
+html.theme-cobalt .contact-detail i span,
+html.theme-cobalt .fixed-filter .folio-counter i,
+html.theme-cobalt .fixed-filter .folio-counter span,
+html.theme-cobalt .inline-filter .folio-counter i,
+html.theme-cobalt .inline-filter .folio-counter span,
+html.theme-cobalt .portfolio-wrap .carousel-counter i,
+html.theme-cobalt .portfolio-wrap .carousel-counter span,
+html.theme-cobalt .page-nav a.ppn i,
+html.theme-cobalt .page-nav a.ppn span,
+html.theme-cobalt .page-nav a.npn i,
+html.theme-cobalt .page-nav a.npn span,
+html.theme-cobalt .sw-button i,
+html.theme-cobalt .sw-button span,
+html.theme-cobalt .image-slider  .swiper-button-prev i i,
+html.theme-cobalt .image-slider  .swiper-button-prev i span,
+html.theme-cobalt .image-slider  .swiper-button-next i i,
+html.theme-cobalt .image-slider  .swiper-button-next i span,
+html.theme-cobalt .home-slider  .swiper-button-prev i i,
+html.theme-cobalt .home-slider  .swiper-button-prev i span,
+html.theme-cobalt .home-slider  .swiper-button-next i i,
+html.theme-cobalt .home-slider  .swiper-button-next i span,
+html.theme-cobalt .custom-skillbar i,
+html.theme-cobalt .custom-skillbar span,
+html.theme-cobalt .current-page i,
+html.theme-cobalt .current-page span,
+html.theme-cobalt .controls button i,
+html.theme-cobalt .controls button span,
+html.theme-cobalt .slide-progress i,
+html.theme-cobalt .slide-progress span,
+html.theme-cobalt .swiper-container-horizontal>.swiper-pagination-bullets .swiper-pagination-bullet.swiper-pagination-bullet-active i,
+html.theme-cobalt .swiper-container-horizontal>.swiper-pagination-bullets .swiper-pagination-bullet.swiper-pagination-bullet-active span,
+html.theme-cobalt .share-icon i,
+html.theme-cobalt .share-icon span,
+html.theme-cobalt .appn:hover span i,
+html.theme-cobalt .appn:hover span span,
+html.theme-cobalt .pagination a:hover i,
+html.theme-cobalt .pagination a:hover span,
+html.theme-cobalt .pagination a.current-page i,
+html.theme-cobalt .pagination a.current-page span,
+html.theme-cobalt .progress-bar i,
+html.theme-cobalt .progress-bar span,
+html.theme-cobalt .image-slider  .swiper-button-prev i,
+html.theme-cobalt .image-slider  .swiper-button-prev span,
+html.theme-cobalt .image-slider  .swiper-button-next i,
+html.theme-cobalt .image-slider  .swiper-button-next span,
+html.theme-cobalt .home-slider  .swiper-button-prev i,
+html.theme-cobalt .home-slider  .swiper-button-prev span,
+html.theme-cobalt .home-slider  .swiper-button-next i,
+html.theme-cobalt .home-slider  .swiper-button-next span,
+html.theme-cobalt .fs-slider-wrap_pagination .swiper-pagination-bullet.swiper-pagination-bullet-active i,
+html.theme-cobalt .fs-slider-wrap_pagination .swiper-pagination-bullet.swiper-pagination-bullet-active span,
+html.theme-cobalt .resum-header i i,
+html.theme-cobalt .resum-header i span,
+html.theme-cobalt .hp_popup i,
+html.theme-cobalt .hp_popup span,
+html.theme-cobalt .loader-bg2 i,
+html.theme-cobalt .loader-bg2 span,
+html.theme-cobalt .pvlin i,
+html.theme-cobalt .pvlin span,
+html.theme-cobalt .nav-holder li span.nav-dec i,
+html.theme-cobalt .nav-holder li span.nav-dec span,
+html.theme-cobalt .to-top i i,
+html.theme-cobalt .to-top i span,
+html.theme-cobalt .team-single-social li a i,
+html.theme-cobalt .team-single-social li a span,
+html.theme-cobalt .post-author-wrap li a i,
+html.theme-cobalt .post-author-wrap li a span {
+	color: #FFFFFF;
+}
+html.theme-cobalt .close-search,
+html.theme-cobalt .nav-holder  li a:hover,
+html.theme-cobalt .nav-holder  li a.act-link,
+html.theme-cobalt .blockquote-wrap:before,
+html.theme-cobalt .nav-contacts li i,
+html.theme-cobalt .hse:hover,
+html.theme-cobalt .scroll-nav ul li a:hover,
+html.theme-cobalt .section-title  h2 span,
+html.theme-cobalt .fixed-filter .gallery-filters  a:hover,
+html.theme-cobalt .show-info span i,
+html.theme-cobalt .artcicle-icon  i,
+html.theme-cobalt .post-meta li i,
+html.theme-cobalt .hero-item p span,
+html.theme-cobalt #success_page p strong,
+html.theme-cobalt .promo-video-text span,
+html.theme-cobalt .fixed-filter .filter-header i,
+html.theme-cobalt .leaflet-touch .leaflet-bar a,
+html.theme-cobalt .cat-item span,
+html.theme-cobalt .widget-posts-date i,
+html.theme-cobalt .post-opt i,
+html.theme-cobalt .widget-inner .post-tags li a,
+html.theme-cobalt .widget-inner  .tagcloud li a,
+html.theme-cobalt .post-tags li a:hover,
+html.theme-cobalt .tagcloud li a:hover,
+html.theme-cobalt .search-submit,
+html.theme-cobalt .subscribe-message i,
+html.theme-cobalt .cus-inner-head-link:hover,
+html.theme-cobalt .text-title span,
+html.theme-cobalt .element-item.close-icon:after,
+html.theme-cobalt .element-item.slider_hover:after,
+html.theme-cobalt .mob-filter_btn i,
+html.theme-cobalt .nav-holder li i,
+html.theme-cobalt .inline-filter a:hover,
+html.theme-cobalt .grid-det h3 a:hover,
+html.theme-cobalt .gallery-items.hid-port-info .grid-det h3 a:hover,
+html.theme-cobalt .nav-contacts li a:hover,
+html.theme-cobalt blockquote:before,
+html.theme-cobalt .milestone-counter,
+html.theme-cobalt .team-info h3 a,
+html.theme-cobalt .team-social li a,
+html.theme-cobalt .team-link:hover i,
+html.theme-cobalt .sl-tabs li i,
+html.theme-cobalt .sl-tabs li:before,
+html.theme-cobalt .testi-header h3,
+html.theme-cobalt .testi-num,
+html.theme-cobalt .contact-detail ul li a,
+html.theme-cobalt .card-item_num,
+html.theme-cobalt .post-tags li a,
+html.theme-cobalt .control-group label,
+html.theme-cobalt .nav-button-wrap:before {
+	color: #6F9BFF;
+}
+html.theme-cobalt .resum-header:after,
+html.theme-cobalt .triangle-dec span,
+html.theme-cobalt .triangle-dec span:before,
+html.theme-cobalt .ab_cirle-dec,
+html.theme-cobalt .element-item,
+html.theme-cobalt blockquote {
+	border-color: #3B7BF0;
+}
+
+/* accent uses in style.css and custom.css */
+html.theme-cobalt .pagination li.current,
+html.theme-cobalt .pagination li:hover {
+	background: #2563EB;
+}
+html.theme-cobalt .pagination li.current,
+html.theme-cobalt .pagination li:hover,
+html.theme-cobalt .pagination li.current i,
+html.theme-cobalt .pagination li.current span,
+html.theme-cobalt .pagination li:hover i,
+html.theme-cobalt .pagination li:hover span {
+	color: #FFFFFF;
+}
+html.theme-cobalt .hero-item h2 span {
+	color: #6F9BFF;
+}
+html.theme-cobalt .store-links a.btn.secondary:hover {
+	border-color: #3B7BF0;
+}
+html.theme-cobalt .role-label {
+	color: #6F9BFF;
+}
+html.theme-cobalt .post-opt ul li span {
+	color: #D8D2C8;
+}
+html.theme-cobalt .project-features li {
+	color: #D8D2C8;
+}
+html.theme-cobalt .project-features li:before {
+	color: #6F9BFF;
+}
+html.theme-cobalt #contact-form input::placeholder,
+html.theme-cobalt #contact-form textarea::placeholder {
+	color: #8E8A84;
+}
+html.theme-cobalt #contact-form #message {
+	color: #6F9BFF;
+}
+html.theme-cobalt .grid-det span {
+	color: #A8A29A;
+}
+html.theme-cobalt .swiper-container-horizontal > .swiper-pagination-bullets .swiper-pagination-bullet.swiper-pagination-bullet-active {
+	background: #2563EB;
+}
+html.theme-cobalt .swiper-container-horizontal > .swiper-pagination-bullets .swiper-pagination-bullet.swiper-pagination-bullet-active,
+html.theme-cobalt .swiper-container-horizontal > .swiper-pagination-bullets .swiper-pagination-bullet.swiper-pagination-bullet-active i,
+html.theme-cobalt .swiper-container-horizontal > .swiper-pagination-bullets .swiper-pagination-bullet.swiper-pagination-bullet-active span {
+	color: #FFFFFF;
+}
+
+/* hand-tuned */
+html.theme-cobalt {
+	--accent: #2563EB;
+	--accent-text: #6F9BFF;
+	--ring-track: #363A3F;
+}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="530" viewBox="0 0 800 530">
+  <rect width="800" height="530" fill="#35353A"/>
+  <rect x="24" y="24" width="752" height="482" fill="none" stroke="#F7B90F" stroke-width="2" stroke-dasharray="10 8"/>
+  <text x="400" y="235" font-family="Poppins, Arial, sans-serif" font-size="40" font-weight="700" fill="#ffffff" text-anchor="middle">Loanly Ledger</text>
+  <text x="400" y="280" font-family="Poppins, Arial, sans-serif" font-size="20" fill="#F7B90F" text-anchor="middle">Loan &amp; ledger tracking app</text>
+  <text x="400" y="330" font-family="Poppins, Arial, sans-serif" font-size="16" fill="#9a9a9f" text-anchor="middle">Placeholder screenshot 2 — replace with loanlyledger-2.jpg</text>
+</svg>

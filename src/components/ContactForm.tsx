@@ -25,7 +25,16 @@ export default function ContactForm() {
       const res = await fetch(profile.formEndpoint, {
         method: "POST",
         headers: { "Content-Type": "application/json", Accept: "application/json" },
-        body: JSON.stringify({ name, email, message, _subject: "New message from portfolio site", _template: "table" }),
+        // _url: the page the message came from (shown in the email); _honey: spam trap, empty for people.
+        body: JSON.stringify({
+          name,
+          email,
+          message,
+          _subject: "New message from portfolio site",
+          _template: "table",
+          _url: window.location.href,
+          _honey: String(data.get("_honey") || ""),
+        }),
       });
       if (!res.ok) throw new Error(String(res.status));
       setStatus({ kind: "ok", text: `Thanks ${name}, your message has been sent. I will get back to you soon.` });
